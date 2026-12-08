@@ -1,0 +1,31 @@
+Activity 1
+
+Function ListQueue()
+    queue <- []
+    shifts <- 0
+Function enqueue(item)
+    enqueue(A)       queue = [A]
+    enqueue(B)       queue = [A,B]
+    enqueue(C)       queue = [A,B,C]
+Function dequeue()
+    If length(queue) == 0 then
+        return "empty"
+    item <- queue[0]       A
+    shifts <- shifts + length(queue) - 1
+    shifts = 0 + 3 - 1 = 2
+    Remove queue[0]        A
+    queue = [B,C]
+    return item            A
+
+Function peek()
+    If length(queue) == 0 then
+        return "empty"
+
+    return queue[0]        B
+Function size()
+    return length(queue)   2
+
+Function is_empty()
+    return length(queue) == 0
+
+return queue, shifts
